@@ -1,5 +1,7 @@
 # Custom Browser Launch
 
+<!-- cspell:words mktemp Getenv -->
+
 ## Connect to a running browser
 
 Start Chrome with a dedicated data directory so the debugging flags work with
